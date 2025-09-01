@@ -1,0 +1,22 @@
+# Codeforces 1400 Rating Submissions
+
+| # | Title | Solution | Tags | Submitted |
+|:-:|-------|----------|------|-----------|
+| 18 | [C - Trip Shopping](https://codeforces.com/contest/2127/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2127/submission/334243205) | `games` `greedy` `sortings` `*1400` | Aug/17/2025 03:55 PM |
+| 17 | [E - Adjacent XOR](https://codeforces.com/contest/2131/problem/E) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2131/submission/333982507) | `brute force` `greedy` `*1400` | Aug/15/2025 02:11 AM |
+| 16 | [A - Guilty --- to the kitchen!](https://codeforces.com/contest/42/problem/A) | [C++20 (GCC 13-64)](https://codeforces.com/contest/42/submission/322517804) | `greedy` `implementation` `*1400` | Jun/02/2025 06:22 PM |
+| 15 | [D - Come a Little Closer](https://codeforces.com/contest/2114/problem/D) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2114/submission/321557628) | `brute force` `greedy` `implementation` `math` `*1400` | May/27/2025 02:54 AM |
+| 14 | [B1 - The Doctor Meets Vader (Easy)](https://codeforces.com/contest/1184/problem/B1) | [C++20 (GCC 13-64)](https://codeforces.com/contest/1184/submission/319604165) | `binary search` `sortings` `*1400` | May/14/2025 01:22 PM |
+| 13 | [C - Valhalla Siege](https://codeforces.com/contest/975/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/975/submission/316918434) | `binary search` `*1400` | Apr/24/2025 12:26 PM |
+| 12 | [A - Weird Sum](https://codeforces.com/contest/1648/problem/A) | [C++20 (GCC 13-64)](https://codeforces.com/contest/1648/submission/316090166) | `combinatorics` `data structures` `geometry` `math` `matrices` `sortings` `*1400` | Apr/18/2025 06:49 PM |
+| 11 | [D1 - Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | [C++20 (GCC 13-64)](https://codeforces.com/contest/670/submission/313515676) | `binary search` `brute force` `implementation` `*1400` | Apr/01/2025 11:34 PM |
+| 10 | [B - Books](https://codeforces.com/contest/279/problem/B) | [C++20 (GCC 13-64)](https://codeforces.com/contest/279/submission/313285014) | `binary search` `brute force` `implementation` `two pointers` `*1400` | Apr/01/2025 12:38 AM |
+| 9 | [B - Subsequence Hate](https://codeforces.com/contest/1363/problem/B) | [C++20 (GCC 13-64)](https://codeforces.com/contest/1363/submission/301324979) | `implementation` `strings` `*1400` | Jan/17/2025 11:10 AM |
+| 8 | [C - Password Cracking](https://codeforces.com/contest/2013/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2013/submission/293709615) | `constructive algorithms` `interactive` `strings` `*1400` | Nov/29/2024 01:13 AM |
+| 7 | [L - Bridge Renovation](https://codeforces.com/contest/2038/problem/L) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2038/submission/292457901) | `brute force` `dp` `greedy` `math` `two pointers` `*1400` | Nov/20/2024 04:16 PM |
+| 6 | [C - DIY](https://codeforces.com/contest/2038/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2038/submission/292344582) | `data structures` `geometry` `greedy` `sortings` `*1400` | Nov/19/2024 08:26 PM |
+| 5 | [B - Alice's Adventures in Permuting](https://codeforces.com/contest/2028/problem/B) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2028/submission/291249381) | `binary search` `implementation` `math` `*1400` | Nov/13/2024 03:35 AM |
+| 4 | [C - Trinity](https://codeforces.com/contest/2032/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2032/submission/291148010) | `binary search` `math` `sortings` `two pointers` `*1400` | Nov/12/2024 12:48 PM |
+| 3 | [E - Klee's SUPER DUPER LARGE Array!!!](https://codeforces.com/contest/2009/problem/E) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2009/submission/288902007) | `binary search` `math` `ternary search` `*1400` | Oct/30/2024 06:30 PM |
+| 2 | [C - Sakurako's Field Trip](https://codeforces.com/contest/2033/problem/C) | [C++20 (GCC 13-64)](https://codeforces.com/contest/2033/submission/288738298) | `dp` `greedy` `two pointers` `*1400` | Oct/29/2024 07:24 PM |
+| 1 | [D - Mathematical Problem](https://codeforces.com/contest/1986/problem/D) | [C++17 (GCC 7-32)](https://codeforces.com/contest/1986/submission/267287528) | `brute force` `dp` `greedy` `implementation` `math` `two pointers` `*1400` | Jun/25/2024 03:08 PM |
